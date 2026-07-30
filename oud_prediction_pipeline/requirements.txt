@@ -1,0 +1,8 @@
+duckdb>=0.10
+pandas
+numpy
+scikit-learn
+xgboost>=2.0
+torch
+pyarrow
+joblib
